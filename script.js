@@ -1,5 +1,5 @@
 //your JS code here. If required.
-const form = document.getelementbyId("student");
+const form = document.getElementById("student");
  form.addEventListener("submit", function(e) {
  e.preventDefault();
 	
@@ -9,12 +9,12 @@ const form = document.getelementbyId("student");
 
             const Email = document.getElementById("Email").value.trim();
 
-            const MobileNumber = document.getElementById("PhoneNumber").value.trim();
+            const PhoneNumber = document.getElementById("PhoneNumber").value.trim();
 
             if (!FirstName || !LastName || !Email || !PhoneNumber) {
                 return;
             }
-	        Alert(
+	        alert(
 				 "FirstName" + FirstName;
 				 "LastName" + LastName;
 				  "PhoneNumber" + PhoneNumber;
