@@ -9,11 +9,14 @@ const form = document.getelementbyId("student");
 
             const Email = document.getElementById("Email").value.trim();
 
-            const MobileNumber = document.getElementById("MobileNumber").value.trim();
+            const MobileNumber = document.getElementById("PhoneNumber").value.trim();
 
-            if (!FirstName || !LastName || !Email || !MobileNumber) {
+            if (!FirstName || !LastName || !Email || !PhoneNumber) {
                 return;
             }
 	        Alert(
-				 FirstName,LastName,MobileNumber,Email
+				 "FirstName" + FirstName;
+				 "LastName" + LastName;
+				  "PhoneNumber" + PhoneNumber;
+	               "Email" + Email;
 			);
