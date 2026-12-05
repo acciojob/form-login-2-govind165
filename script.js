@@ -15,8 +15,8 @@ const form = document.getElementById("student");
                 return;
             }
 	        alert(
-				 "FirstName" + FirstName +" "
-				 "LastName" + LastName +" "
-				  "PhoneNumber" + PhoneNumber +" "
-	               "Email" + Email;
+				 "FirstName:" + FirstName +" "+
+				 "LastName:" + LastName +" "+
+				  "PhoneNumber:" + PhoneNumber +" "+
+	               "Email:" + Email;
 			);
